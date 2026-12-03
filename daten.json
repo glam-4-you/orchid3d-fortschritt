@@ -5,6 +5,17 @@
  ],
  "objekte": [
   {
+   "accession": "2010-0046",
+   "daten": [
+    "2026-12-03"
+   ],
+   "datum": "2026-12-03",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Pleurothallis tonduzii",
+   "scans": 1
+  },
+  {
    "accession": "2018-0014",
    "bild": "bilder/2018-0014.jpg",
    "daten": [
@@ -1774,19 +1785,19 @@
    "scans": 1
   }
  ],
- "scans": 153,
- "stand": "2026-12-03T12:46+01:00",
- "stand_text": "03.12.2026 12:46",
+ "scans": 154,
+ "stand": "2026-12-03T12:55+01:00",
+ "stand_text": "03.12.2026 12:55",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "98 offen, 14 Arbeitstage (Mo–Fr) → 7,0 Objekte je Arbeitstag",
+  "bedarf": "97 offen, 14 Arbeitstage (Mo–Fr) → 7,0 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 152,
+  "erreicht": 153,
   "je_tag": 7.0,
-  "offen": 98,
+  "offen": 97,
   "prozent": 61,
   "tage": 14,
-  "text": "152 / 250 — 61 % erreicht",
+  "text": "153 / 250 — 61 % erreicht",
   "vorbei": false
  }
 }
