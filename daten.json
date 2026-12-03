@@ -5,6 +5,18 @@
  ],
  "objekte": [
   {
+   "accession": "2013-0072",
+   "bild": "bilder/2013-0072.jpg",
+   "daten": [
+    "2026-12-03"
+   ],
+   "datum": "2026-12-03",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Xylobium sulfurinum",
+   "scans": 1
+  },
+  {
    "accession": "1980-2385",
    "bild": "bilder/1980-2385.jpg",
    "daten": [
@@ -1702,19 +1714,19 @@
    "scans": 1
   }
  ],
- "scans": 147,
- "stand": "2026-12-03T10:12+01:00",
- "stand_text": "03.12.2026 10:12",
+ "scans": 148,
+ "stand": "2026-12-03T10:58+01:00",
+ "stand_text": "03.12.2026 10:58",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "104 offen, 14 Arbeitstage (Mo–Fr) → 7,5 Objekte je Arbeitstag",
+  "bedarf": "103 offen, 14 Arbeitstage (Mo–Fr) → 7,4 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 146,
-  "je_tag": 7.5,
-  "offen": 104,
-  "prozent": 58,
+  "erreicht": 147,
+  "je_tag": 7.4,
+  "offen": 103,
+  "prozent": 59,
   "tage": 14,
-  "text": "146 / 250 — 58 % erreicht",
+  "text": "147 / 250 — 59 % erreicht",
   "vorbei": false
  }
 }
