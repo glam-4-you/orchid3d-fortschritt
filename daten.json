@@ -5,6 +5,18 @@
  ],
  "objekte": [
   {
+   "accession": "2010-0056",
+   "bild": "bilder/2010-0056.jpg",
+   "daten": [
+    "2026-12-03"
+   ],
+   "datum": "2026-12-03",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Dracula felix",
+   "scans": 1
+  },
+  {
    "accession": "2018-0012",
    "bild": "bilder/2018-0012.jpg",
    "daten": [
@@ -1810,19 +1822,19 @@
    "scans": 1
   }
  ],
- "scans": 156,
- "stand": "2026-12-03T13:09+01:00",
- "stand_text": "03.12.2026 13:09",
+ "scans": 157,
+ "stand": "2026-12-03T13:26+01:00",
+ "stand_text": "03.12.2026 13:26",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "95 offen, 14 Arbeitstage (Mo–Fr) → 6,8 Objekte je Arbeitstag",
+  "bedarf": "94 offen, 14 Arbeitstage (Mo–Fr) → 6,8 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 155,
+  "erreicht": 156,
   "je_tag": 6.8,
-  "offen": 95,
+  "offen": 94,
   "prozent": 62,
   "tage": 14,
-  "text": "155 / 250 — 62 % erreicht",
+  "text": "156 / 250 — 62 % erreicht",
   "vorbei": false
  }
 }
