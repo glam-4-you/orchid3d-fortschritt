@@ -5,6 +5,18 @@
  ],
  "objekte": [
   {
+   "accession": "2010-0317",
+   "bild": "bilder/2010-0317.jpg",
+   "daten": [
+    "2026-12-03"
+   ],
+   "datum": "2026-12-03",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Acianthera saundersiana",
+   "scans": 1
+  },
+  {
    "accession": "1988-1031",
    "bild": "bilder/1988-1031.jpg",
    "daten": [
@@ -1750,19 +1762,19 @@
    "scans": 1
   }
  ],
- "scans": 151,
- "stand": "2026-12-03T11:49+01:00",
- "stand_text": "03.12.2026 11:49",
+ "scans": 152,
+ "stand": "2026-12-03T12:17+01:00",
+ "stand_text": "03.12.2026 12:17",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "100 offen, 14 Arbeitstage (Mo–Fr) → 7,2 Objekte je Arbeitstag",
+  "bedarf": "99 offen, 14 Arbeitstage (Mo–Fr) → 7,1 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 150,
-  "je_tag": 7.2,
-  "offen": 100,
+  "erreicht": 151,
+  "je_tag": 7.1,
+  "offen": 99,
   "prozent": 60,
   "tage": 14,
-  "text": "150 / 250 — 60 % erreicht",
+  "text": "151 / 250 — 60 % erreicht",
   "vorbei": false
  }
 }
