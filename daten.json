@@ -5,6 +5,18 @@
  ],
  "objekte": [
   {
+   "accession": "1979-0141",
+   "bild": "bilder/1979-0141.jpg",
+   "daten": [
+    "2026-12-03"
+   ],
+   "datum": "2026-12-03",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Masdevallia attenuata",
+   "scans": 1
+  },
+  {
    "accession": "2010-0246",
    "bild": "bilder/2010-0246.jpg",
    "daten": [
@@ -1870,19 +1882,19 @@
    "scans": 1
   }
  ],
- "scans": 161,
- "stand": "2026-12-03T15:11+01:00",
- "stand_text": "03.12.2026 15:11",
+ "scans": 162,
+ "stand": "2026-12-03T15:21+01:00",
+ "stand_text": "03.12.2026 15:21",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "90 offen, 14 Arbeitstage (Mo–Fr) → 6,5 Objekte je Arbeitstag",
+  "bedarf": "89 offen, 14 Arbeitstage (Mo–Fr) → 6,4 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 160,
-  "je_tag": 6.5,
-  "offen": 90,
+  "erreicht": 161,
+  "je_tag": 6.4,
+  "offen": 89,
   "prozent": 64,
   "tage": 14,
-  "text": "160 / 250 — 64 % erreicht",
+  "text": "161 / 250 — 64 % erreicht",
   "vorbei": false
  }
 }
