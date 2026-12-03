@@ -5,6 +5,18 @@
  ],
  "objekte": [
   {
+   "accession": "2010-0246",
+   "bild": "bilder/2010-0246.jpg",
+   "daten": [
+    "2026-12-03"
+   ],
+   "datum": "2026-12-03",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Bulbophyllum clavatum",
+   "scans": 1
+  },
+  {
    "accession": "1982-2249",
    "bild": "bilder/1982-2249.jpg",
    "daten": [
@@ -1858,19 +1870,19 @@
    "scans": 1
   }
  ],
- "scans": 160,
- "stand": "2026-12-03T14:43+01:00",
- "stand_text": "03.12.2026 14:43",
+ "scans": 161,
+ "stand": "2026-12-03T15:11+01:00",
+ "stand_text": "03.12.2026 15:11",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "91 offen, 14 Arbeitstage (Mo–Fr) → 6,5 Objekte je Arbeitstag",
+  "bedarf": "90 offen, 14 Arbeitstage (Mo–Fr) → 6,5 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 159,
+  "erreicht": 160,
   "je_tag": 6.5,
-  "offen": 91,
+  "offen": 90,
   "prozent": 64,
   "tage": 14,
-  "text": "159 / 250 — 64 % erreicht",
+  "text": "160 / 250 — 64 % erreicht",
   "vorbei": false
  }
 }
