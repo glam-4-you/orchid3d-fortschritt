@@ -5,6 +5,18 @@
  ],
  "objekte": [
   {
+   "accession": "2016-0176",
+   "bild": "bilder/2016-0176.jpg",
+   "daten": [
+    "2026-12-03"
+   ],
+   "datum": "2026-12-03",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Lycaste brevispatha",
+   "scans": 1
+  },
+  {
    "accession": "2018-0030",
    "bild": "bilder/2018-0030.jpg",
    "daten": [
@@ -1726,19 +1738,19 @@
    "scans": 1
   }
  ],
- "scans": 149,
- "stand": "2026-12-03T11:09+01:00",
- "stand_text": "03.12.2026 11:09",
+ "scans": 150,
+ "stand": "2026-12-03T11:37+01:00",
+ "stand_text": "03.12.2026 11:37",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "102 offen, 14 Arbeitstage (Mo–Fr) → 7,3 Objekte je Arbeitstag",
+  "bedarf": "101 offen, 14 Arbeitstage (Mo–Fr) → 7,3 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 148,
+  "erreicht": 149,
   "je_tag": 7.3,
-  "offen": 102,
-  "prozent": 59,
+  "offen": 101,
+  "prozent": 60,
   "tage": 14,
-  "text": "148 / 250 — 59 % erreicht",
+  "text": "149 / 250 — 60 % erreicht",
   "vorbei": false
  }
 }
