@@ -5,6 +5,18 @@
  ],
  "objekte": [
   {
+   "accession": "2010-0107",
+   "bild": "bilder/2010-0107.jpg",
+   "daten": [
+    "2026-12-03"
+   ],
+   "datum": "2026-12-03",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Restrepia elegans",
+   "scans": 1
+  },
+  {
    "accession": "2010-0046",
    "bild": "bilder/2010-0046.jpg",
    "daten": [
@@ -1786,19 +1798,19 @@
    "scans": 1
   }
  ],
- "scans": 154,
+ "scans": 155,
  "stand": "2026-12-03T13:01+01:00",
  "stand_text": "03.12.2026 13:01",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "97 offen, 14 Arbeitstage (Mo–Fr) → 7,0 Objekte je Arbeitstag",
+  "bedarf": "96 offen, 14 Arbeitstage (Mo–Fr) → 6,9 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 153,
-  "je_tag": 7.0,
-  "offen": 97,
-  "prozent": 61,
+  "erreicht": 154,
+  "je_tag": 6.9,
+  "offen": 96,
+  "prozent": 62,
   "tage": 14,
-  "text": "153 / 250 — 61 % erreicht",
+  "text": "154 / 250 — 62 % erreicht",
   "vorbei": false
  }
 }
