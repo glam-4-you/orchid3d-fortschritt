@@ -5,6 +5,18 @@
  ],
  "objekte": [
   {
+   "accession": "1982-2249",
+   "bild": "bilder/1982-2249.jpg",
+   "daten": [
+    "2026-12-03"
+   ],
+   "datum": "2026-12-03",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Coelogyne tomentosa",
+   "scans": 1
+  },
+  {
    "accession": "1969-0122",
    "bild": "bilder/1969-0122.jpg",
    "daten": [
@@ -1846,19 +1858,19 @@
    "scans": 1
   }
  ],
- "scans": 159,
- "stand": "2026-12-03T14:31+01:00",
- "stand_text": "03.12.2026 14:31",
+ "scans": 160,
+ "stand": "2026-12-03T14:43+01:00",
+ "stand_text": "03.12.2026 14:43",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "92 offen, 14 Arbeitstage (Mo–Fr) → 6,6 Objekte je Arbeitstag",
+  "bedarf": "91 offen, 14 Arbeitstage (Mo–Fr) → 6,5 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 158,
-  "je_tag": 6.6,
-  "offen": 92,
-  "prozent": 63,
+  "erreicht": 159,
+  "je_tag": 6.5,
+  "offen": 91,
+  "prozent": 64,
   "tage": 14,
-  "text": "158 / 250 — 63 % erreicht",
+  "text": "159 / 250 — 64 % erreicht",
   "vorbei": false
  }
 }
