@@ -5,6 +5,17 @@
  ],
  "objekte": [
   {
+   "accession": "2010-0079",
+   "daten": [
+    "2026-12-04"
+   ],
+   "datum": "2026-12-04",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Dichaea muricatoides",
+   "scans": 1
+  },
+  {
    "accession": "1987-1065",
    "bild": "bilder/1987-1065.jpg",
    "daten": [
@@ -1918,19 +1929,19 @@
    "scans": 1
   }
  ],
- "scans": 165,
- "stand": "2026-12-04T10:37+01:00",
- "stand_text": "04.12.2026 10:37",
+ "scans": 166,
+ "stand": "2026-12-04T10:58+01:00",
+ "stand_text": "04.12.2026 10:58",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "86 offen, 13 Arbeitstage (Mo–Fr) → 6,7 Objekte je Arbeitstag",
+  "bedarf": "85 offen, 13 Arbeitstage (Mo–Fr) → 6,6 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 164,
-  "je_tag": 6.7,
-  "offen": 86,
+  "erreicht": 165,
+  "je_tag": 6.6,
+  "offen": 85,
   "prozent": 66,
   "tage": 13,
-  "text": "164 / 250 — 66 % erreicht",
+  "text": "165 / 250 — 66 % erreicht",
   "vorbei": false
  }
 }
