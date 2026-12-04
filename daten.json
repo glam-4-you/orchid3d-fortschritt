@@ -5,6 +5,18 @@
  ],
  "objekte": [
   {
+   "accession": "2010-0294",
+   "bild": "bilder/2010-0294.jpg",
+   "daten": [
+    "2026-12-04"
+   ],
+   "datum": "2026-12-04",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Vanda luzonica",
+   "scans": 1
+  },
+  {
    "accession": "1970-1296",
    "bild": "bilder/1970-1296.jpg",
    "daten": [
@@ -1966,19 +1978,19 @@
    "scans": 1
   }
  ],
- "scans": 169,
- "stand": "2026-12-04T11:47+01:00",
- "stand_text": "04.12.2026 11:47",
+ "scans": 170,
+ "stand": "2026-12-04T12:38+01:00",
+ "stand_text": "04.12.2026 12:38",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "82 offen, 13 Arbeitstage (Mo–Fr) → 6,4 Objekte je Arbeitstag",
+  "bedarf": "81 offen, 13 Arbeitstage (Mo–Fr) → 6,3 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 168,
-  "je_tag": 6.4,
-  "offen": 82,
-  "prozent": 67,
+  "erreicht": 169,
+  "je_tag": 6.3,
+  "offen": 81,
+  "prozent": 68,
   "tage": 13,
-  "text": "168 / 250 — 67 % erreicht",
+  "text": "169 / 250 — 68 % erreicht",
   "vorbei": false
  }
 }
