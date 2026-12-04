@@ -5,6 +5,18 @@
  ],
  "objekte": [
   {
+   "accession": "1970-1296",
+   "bild": "bilder/1970-1296.jpg",
+   "daten": [
+    "2026-12-04"
+   ],
+   "datum": "2026-12-04",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Angraecum eburneum",
+   "scans": 1
+  },
+  {
    "accession": "1981-2202",
    "bild": "bilder/1981-2202.jpg",
    "daten": [
@@ -1954,19 +1966,19 @@
    "scans": 1
   }
  ],
- "scans": 168,
- "stand": "2026-12-04T11:13+01:00",
- "stand_text": "04.12.2026 11:13",
+ "scans": 169,
+ "stand": "2026-12-04T11:45+01:00",
+ "stand_text": "04.12.2026 11:45",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "83 offen, 13 Arbeitstage (Mo–Fr) → 6,4 Objekte je Arbeitstag",
+  "bedarf": "82 offen, 13 Arbeitstage (Mo–Fr) → 6,4 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 167,
+  "erreicht": 168,
   "je_tag": 6.4,
-  "offen": 83,
+  "offen": 82,
   "prozent": 67,
   "tage": 13,
-  "text": "167 / 250 — 67 % erreicht",
+  "text": "168 / 250 — 67 % erreicht",
   "vorbei": false
  }
 }
