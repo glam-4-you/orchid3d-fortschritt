@@ -5,6 +5,18 @@
  ],
  "objekte": [
   {
+   "accession": "1987-1065",
+   "bild": "bilder/1987-1065.jpg",
+   "daten": [
+    "2026-12-04"
+   ],
+   "datum": "2026-12-04",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Bulbophyllum laxiflorum",
+   "scans": 1
+  },
+  {
    "accession": "1980-2200",
    "bild": "bilder/1980-2200.jpg",
    "daten": [
@@ -1906,19 +1918,19 @@
    "scans": 1
   }
  ],
- "scans": 164,
- "stand": "2026-12-03T17:29+01:00",
- "stand_text": "03.12.2026 17:29",
+ "scans": 165,
+ "stand": "2026-12-04T10:37+01:00",
+ "stand_text": "04.12.2026 10:37",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "87 offen, 14 Arbeitstage (Mo–Fr) → 6,3 Objekte je Arbeitstag",
+  "bedarf": "86 offen, 13 Arbeitstage (Mo–Fr) → 6,7 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 163,
-  "je_tag": 6.3,
-  "offen": 87,
-  "prozent": 65,
-  "tage": 14,
-  "text": "163 / 250 — 65 % erreicht",
+  "erreicht": 164,
+  "je_tag": 6.7,
+  "offen": 86,
+  "prozent": 66,
+  "tage": 13,
+  "text": "164 / 250 — 66 % erreicht",
   "vorbei": false
  }
 }
