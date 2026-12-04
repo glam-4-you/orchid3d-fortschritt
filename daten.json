@@ -1,6 +1,7 @@
 {
  "format": "orchid.fortschritt_seite/1",
  "mehrfach": [
+  "2010-0294",
   "2010-0153"
  ],
  "objekte": [
@@ -8,13 +9,14 @@
    "accession": "2010-0294",
    "bild": "bilder/2010-0294.jpg",
    "daten": [
+    "2026-12-04",
     "2026-12-04"
    ],
    "datum": "2026-12-04",
    "in_liste": true,
-   "mehrfach": false,
+   "mehrfach": true,
    "name": "Vanda luzonica",
-   "scans": 1
+   "scans": 2
   },
   {
    "accession": "1970-1296",
@@ -1978,9 +1980,9 @@
    "scans": 1
   }
  ],
- "scans": 170,
- "stand": "2026-12-04T12:38+01:00",
- "stand_text": "04.12.2026 12:38",
+ "scans": 171,
+ "stand": "2026-12-04T13:26+01:00",
+ "stand_text": "04.12.2026 13:26",
  "ziel": {
   "anzahl": 250,
   "bedarf": "81 offen, 13 Arbeitstage (Mo–Fr) → 6,3 Objekte je Arbeitstag",
