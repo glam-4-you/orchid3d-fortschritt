@@ -6,6 +6,18 @@
  ],
  "objekte": [
   {
+   "accession": "1980-0020",
+   "bild": "bilder/1980-0020.jpg",
+   "daten": [
+    "2026-12-08"
+   ],
+   "datum": "2026-12-08",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Dendrochilum saccolabium",
+   "scans": 1
+  },
+  {
    "accession": "1999-1222",
    "bild": "bilder/1999-1222.jpg",
    "daten": [
@@ -2004,19 +2016,19 @@
    "scans": 1
   }
  ],
- "scans": 173,
- "stand": "2026-12-08T13:30+01:00",
- "stand_text": "08.12.2026 13:30",
+ "scans": 174,
+ "stand": "2026-12-08T14:11+01:00",
+ "stand_text": "08.12.2026 14:11",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "79 offen, 11 Arbeitstage (Mo–Fr) → 7,2 Objekte je Arbeitstag",
+  "bedarf": "78 offen, 11 Arbeitstage (Mo–Fr) → 7,1 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 171,
-  "je_tag": 7.2,
-  "offen": 79,
-  "prozent": 68,
+  "erreicht": 172,
+  "je_tag": 7.1,
+  "offen": 78,
+  "prozent": 69,
   "tage": 11,
-  "text": "171 / 250 — 68 % erreicht",
+  "text": "172 / 250 — 69 % erreicht",
   "vorbei": false
  }
 }
