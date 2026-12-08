@@ -6,6 +6,30 @@
  ],
  "objekte": [
   {
+   "accession": "1999-1222",
+   "bild": "bilder/1999-1222.jpg",
+   "daten": [
+    "2026-12-04"
+   ],
+   "datum": "2026-12-04",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Vanda tricolor",
+   "scans": 1
+  },
+  {
+   "accession": "1984-0914",
+   "bild": "bilder/1984-0914.jpg",
+   "daten": [
+    "2026-12-04"
+   ],
+   "datum": "2026-12-04",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Angraecum eburneum subsp. giryamae",
+   "scans": 1
+  },
+  {
    "accession": "2010-0294",
    "bild": "bilder/2010-0294.jpg",
    "daten": [
@@ -1980,19 +2004,19 @@
    "scans": 1
   }
  ],
- "scans": 171,
- "stand": "2026-12-04T13:26+01:00",
- "stand_text": "04.12.2026 13:26",
+ "scans": 173,
+ "stand": "2026-12-08T13:18+01:00",
+ "stand_text": "08.12.2026 13:18",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "81 offen, 13 Arbeitstage (Mo–Fr) → 6,3 Objekte je Arbeitstag",
+  "bedarf": "79 offen, 11 Arbeitstage (Mo–Fr) → 7,2 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 169,
-  "je_tag": 6.3,
-  "offen": 81,
+  "erreicht": 171,
+  "je_tag": 7.2,
+  "offen": 79,
   "prozent": 68,
-  "tage": 13,
-  "text": "169 / 250 — 68 % erreicht",
+  "tage": 11,
+  "text": "171 / 250 — 68 % erreicht",
   "vorbei": false
  }
 }
