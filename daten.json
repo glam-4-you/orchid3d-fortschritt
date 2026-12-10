@@ -6,6 +6,18 @@
  ],
  "objekte": [
   {
+   "accession": "1982-2660",
+   "bild": "bilder/1982-2660.jpg",
+   "daten": [
+    "2026-12-10"
+   ],
+   "datum": "2026-12-10",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Paphiopedilum Harrisianum 'Superbum'",
+   "scans": 1
+  },
+  {
    "accession": "1999-0937",
    "bild": "bilder/1999-0937.jpg",
    "daten": [
@@ -2052,19 +2064,19 @@
    "scans": 1
   }
  ],
- "scans": 177,
- "stand": "2026-12-10T14:40+01:00",
- "stand_text": "10.12.2026 14:40",
+ "scans": 178,
+ "stand": "2026-12-10T14:51+01:00",
+ "stand_text": "10.12.2026 14:51",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "75 offen, 9 Arbeitstage (Mo–Fr) → 8,4 Objekte je Arbeitstag",
+  "bedarf": "74 offen, 9 Arbeitstage (Mo–Fr) → 8,3 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 175,
-  "je_tag": 8.4,
-  "offen": 75,
+  "erreicht": 176,
+  "je_tag": 8.3,
+  "offen": 74,
   "prozent": 70,
   "tage": 9,
-  "text": "175 / 250 — 70 % erreicht",
+  "text": "176 / 250 — 70 % erreicht",
   "vorbei": false
  }
 }
