@@ -6,6 +6,18 @@
  ],
  "objekte": [
   {
+   "accession": "1999-0937",
+   "bild": "bilder/1999-0937.jpg",
+   "daten": [
+    "2026-12-10"
+   ],
+   "datum": "2026-12-10",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Aeranthes grandiflora",
+   "scans": 1
+  },
+  {
    "accession": "1989-1044",
    "bild": "bilder/1989-1044.jpg",
    "daten": [
@@ -2040,19 +2052,19 @@
    "scans": 1
   }
  ],
- "scans": 176,
- "stand": "2026-12-10T14:28+01:00",
- "stand_text": "10.12.2026 14:28",
+ "scans": 177,
+ "stand": "2026-12-10T14:40+01:00",
+ "stand_text": "10.12.2026 14:40",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "76 offen, 9 Arbeitstage (Mo–Fr) → 8,5 Objekte je Arbeitstag",
+  "bedarf": "75 offen, 9 Arbeitstage (Mo–Fr) → 8,4 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 174,
-  "je_tag": 8.5,
-  "offen": 76,
+  "erreicht": 175,
+  "je_tag": 8.4,
+  "offen": 75,
   "prozent": 70,
   "tage": 9,
-  "text": "174 / 250 — 70 % erreicht",
+  "text": "175 / 250 — 70 % erreicht",
   "vorbei": false
  }
 }
