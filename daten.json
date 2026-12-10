@@ -6,6 +6,18 @@
  ],
  "objekte": [
   {
+   "accession": "2017-0061",
+   "bild": "bilder/2017-0061.jpg",
+   "daten": [
+    "2026-12-10"
+   ],
+   "datum": "2026-12-10",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Masdevallia lehmannii",
+   "scans": 1
+  },
+  {
    "accession": "1980-0020",
    "bild": "bilder/1980-0020.jpg",
    "daten": [
@@ -2016,19 +2028,19 @@
    "scans": 1
   }
  ],
- "scans": 174,
- "stand": "2026-12-10T10:02+01:00",
- "stand_text": "10.12.2026 10:02",
+ "scans": 175,
+ "stand": "2026-12-10T14:21+01:00",
+ "stand_text": "10.12.2026 14:21",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "78 offen, 9 Arbeitstage (Mo–Fr) → 8,7 Objekte je Arbeitstag",
+  "bedarf": "77 offen, 9 Arbeitstage (Mo–Fr) → 8,6 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 172,
-  "je_tag": 8.7,
-  "offen": 78,
+  "erreicht": 173,
+  "je_tag": 8.6,
+  "offen": 77,
   "prozent": 69,
   "tage": 9,
-  "text": "172 / 250 — 69 % erreicht",
+  "text": "173 / 250 — 69 % erreicht",
   "vorbei": false
  }
 }
