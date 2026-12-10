@@ -6,6 +6,18 @@
  ],
  "objekte": [
   {
+   "accession": "2022-0036",
+   "bild": "bilder/2022-0036.jpg",
+   "daten": [
+    "2026-12-10"
+   ],
+   "datum": "2026-12-10",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Pleurothallis marthae",
+   "scans": 1
+  },
+  {
    "accession": "1989-1039",
    "bild": "bilder/1989-1039.jpg",
    "daten": [
@@ -2076,19 +2088,19 @@
    "scans": 1
   }
  ],
- "scans": 179,
- "stand": "2026-12-10T14:57+01:00",
- "stand_text": "10.12.2026 14:57",
+ "scans": 180,
+ "stand": "2026-12-10T15:07+01:00",
+ "stand_text": "10.12.2026 15:07",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "73 offen, 9 Arbeitstage (Mo–Fr) → 8,2 Objekte je Arbeitstag",
+  "bedarf": "72 offen, 9 Arbeitstage (Mo–Fr) → 8,0 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 177,
-  "je_tag": 8.2,
-  "offen": 73,
+  "erreicht": 178,
+  "je_tag": 8.0,
+  "offen": 72,
   "prozent": 71,
   "tage": 9,
-  "text": "177 / 250 — 71 % erreicht",
+  "text": "178 / 250 — 71 % erreicht",
   "vorbei": false
  }
 }
