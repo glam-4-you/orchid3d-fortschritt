@@ -6,6 +6,18 @@
  ],
  "objekte": [
   {
+   "accession": "2002-0002",
+   "bild": "bilder/2002-0002.jpg",
+   "daten": [
+    "2026-12-11"
+   ],
+   "datum": "2026-12-11",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Maxillaria horichii",
+   "scans": 1
+  },
+  {
    "accession": "1988-0872",
    "bild": "bilder/1988-0872.jpg",
    "daten": [
@@ -2136,19 +2148,19 @@
    "scans": 1
   }
  ],
- "scans": 184,
- "stand": "2026-12-11T11:12+01:00",
- "stand_text": "11.12.2026 11:12",
+ "scans": 185,
+ "stand": "2026-12-11T11:26+01:00",
+ "stand_text": "11.12.2026 11:26",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "68 offen, 8 Arbeitstage (Mo–Fr) → 8,5 Objekte je Arbeitstag",
+  "bedarf": "67 offen, 8 Arbeitstage (Mo–Fr) → 8,4 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 182,
-  "je_tag": 8.5,
-  "offen": 68,
+  "erreicht": 183,
+  "je_tag": 8.4,
+  "offen": 67,
   "prozent": 73,
   "tage": 8,
-  "text": "182 / 250 — 73 % erreicht",
+  "text": "183 / 250 — 73 % erreicht",
   "vorbei": false
  }
 }
