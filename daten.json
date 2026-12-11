@@ -6,6 +6,18 @@
  ],
  "objekte": [
   {
+   "accession": "2010-0103",
+   "bild": "bilder/2010-0103.jpg",
+   "daten": [
+    "2026-12-11"
+   ],
+   "datum": "2026-12-11",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Oncidium cheirophorum",
+   "scans": 1
+  },
+  {
    "accession": "2013-0075",
    "bild": "bilder/2013-0075.jpg",
    "daten": [
@@ -2160,19 +2172,19 @@
    "scans": 1
   }
  ],
- "scans": 186,
- "stand": "2026-12-11T11:40+01:00",
- "stand_text": "11.12.2026 11:40",
+ "scans": 187,
+ "stand": "2026-12-11T11:47+01:00",
+ "stand_text": "11.12.2026 11:47",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "66 offen, 8 Arbeitstage (Mo–Fr) → 8,3 Objekte je Arbeitstag",
+  "bedarf": "65 offen, 8 Arbeitstage (Mo–Fr) → 8,2 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 184,
-  "je_tag": 8.3,
-  "offen": 66,
+  "erreicht": 185,
+  "je_tag": 8.2,
+  "offen": 65,
   "prozent": 74,
   "tage": 8,
-  "text": "184 / 250 — 74 % erreicht",
+  "text": "185 / 250 — 74 % erreicht",
   "vorbei": false
  }
 }
