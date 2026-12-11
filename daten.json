@@ -6,6 +6,18 @@
  ],
  "objekte": [
   {
+   "accession": "1987-1080",
+   "bild": "bilder/1987-1080.jpg",
+   "daten": [
+    "2026-12-11"
+   ],
+   "datum": "2026-12-11",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Bulbophyllum tricornoides",
+   "scans": 1
+  },
+  {
    "accession": "1990-0094",
    "bild": "bilder/1990-0094.jpg",
    "daten": [
@@ -2184,19 +2196,19 @@
    "scans": 1
   }
  ],
- "scans": 188,
- "stand": "2026-12-11T11:59+01:00",
- "stand_text": "11.12.2026 11:59",
+ "scans": 189,
+ "stand": "2026-12-11T12:16+01:00",
+ "stand_text": "11.12.2026 12:16",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "64 offen, 8 Arbeitstage (Mo–Fr) → 8,0 Objekte je Arbeitstag",
+  "bedarf": "63 offen, 8 Arbeitstage (Mo–Fr) → 7,9 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 186,
-  "je_tag": 8.0,
-  "offen": 64,
-  "prozent": 74,
+  "erreicht": 187,
+  "je_tag": 7.9,
+  "offen": 63,
+  "prozent": 75,
   "tage": 8,
-  "text": "186 / 250 — 74 % erreicht",
+  "text": "187 / 250 — 75 % erreicht",
   "vorbei": false
  }
 }
