@@ -6,6 +6,18 @@
  ],
  "objekte": [
   {
+   "accession": "1987-1116",
+   "bild": "bilder/1987-1116.jpg",
+   "daten": [
+    "2026-12-11"
+   ],
+   "datum": "2026-12-11",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Dendrobium indivisum",
+   "scans": 1
+  },
+  {
    "accession": "2020-0021",
    "bild": "bilder/2020-0021.jpg",
    "daten": [
@@ -2112,19 +2124,19 @@
    "scans": 1
   }
  ],
- "scans": 182,
- "stand": "2026-12-11T10:48+01:00",
- "stand_text": "11.12.2026 10:48",
+ "scans": 183,
+ "stand": "2026-12-11T10:57+01:00",
+ "stand_text": "11.12.2026 10:57",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "70 offen, 8 Arbeitstage (Mo–Fr) → 8,8 Objekte je Arbeitstag",
+  "bedarf": "69 offen, 8 Arbeitstage (Mo–Fr) → 8,7 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 180,
-  "je_tag": 8.8,
-  "offen": 70,
+  "erreicht": 181,
+  "je_tag": 8.7,
+  "offen": 69,
   "prozent": 72,
   "tage": 8,
-  "text": "180 / 250 — 72 % erreicht",
+  "text": "181 / 250 — 72 % erreicht",
   "vorbei": false
  }
 }
