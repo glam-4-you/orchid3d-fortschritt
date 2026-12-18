@@ -2209,17 +2209,17 @@
   }
  ],
  "scans": 190,
- "stand": "2026-12-17T19:57+01:00",
- "stand_text": "17.12.2026 19:57",
+ "stand": "2026-12-18T15:17+01:00",
+ "stand_text": "18.12.2026 15:17",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "62 offen, 4 Arbeitstage (Mo–Fr) → 15,5 Objekte je Arbeitstag",
+  "bedarf": "62 offen, 3 Arbeitstage (Mo–Fr) → 20,7 Objekte je Arbeitstag",
   "datum": "2026-12-22",
   "erreicht": 188,
-  "je_tag": 15.5,
+  "je_tag": 20.7,
   "offen": 62,
   "prozent": 75,
-  "tage": 4,
+  "tage": 3,
   "text": "188 / 250 — 75 % erreicht",
   "vorbei": false
  }
