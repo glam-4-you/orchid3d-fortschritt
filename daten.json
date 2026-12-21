@@ -6,6 +6,17 @@
  ],
  "objekte": [
   {
+   "accession": "1982-2554",
+   "daten": [
+    "2026-12-21"
+   ],
+   "datum": "2026-12-21",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Mediocalcar decoratum",
+   "scans": 1
+  },
+  {
    "accession": "1981-0203",
    "bild": "bilder/1981-0203.jpg",
    "daten": [
@@ -2304,19 +2315,19 @@
    "scans": 1
   }
  ],
- "scans": 198,
- "stand": "2026-12-21T12:46+01:00",
- "stand_text": "21.12.2026 12:46",
+ "scans": 199,
+ "stand": "2026-12-21T12:52+01:00",
+ "stand_text": "21.12.2026 12:52",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "54 offen, 2 Arbeitstage (Mo–Fr) → 27,0 Objekte je Arbeitstag",
+  "bedarf": "53 offen, 2 Arbeitstage (Mo–Fr) → 26,5 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 196,
-  "je_tag": 27.0,
-  "offen": 54,
-  "prozent": 78,
+  "erreicht": 197,
+  "je_tag": 26.5,
+  "offen": 53,
+  "prozent": 79,
   "tage": 2,
-  "text": "196 / 250 — 78 % erreicht",
+  "text": "197 / 250 — 79 % erreicht",
   "vorbei": false
  }
 }
