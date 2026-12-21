@@ -6,6 +6,18 @@
  ],
  "objekte": [
   {
+   "accession": "2003-0136",
+   "bild": "bilder/2003-0136.jpg",
+   "daten": [
+    "2026-12-21"
+   ],
+   "datum": "2026-12-21",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Bulbophyllum picturatum",
+   "scans": 1
+  },
+  {
    "accession": "1982-2554",
    "bild": "bilder/1982-2554.jpg",
    "daten": [
@@ -2316,19 +2328,19 @@
    "scans": 1
   }
  ],
- "scans": 199,
- "stand": "2026-12-21T12:52+01:00",
- "stand_text": "21.12.2026 12:52",
+ "scans": 200,
+ "stand": "2026-12-21T12:59+01:00",
+ "stand_text": "21.12.2026 12:59",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "53 offen, 2 Arbeitstage (Mo–Fr) → 26,5 Objekte je Arbeitstag",
+  "bedarf": "52 offen, 2 Arbeitstage (Mo–Fr) → 26,0 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 197,
-  "je_tag": 26.5,
-  "offen": 53,
+  "erreicht": 198,
+  "je_tag": 26.0,
+  "offen": 52,
   "prozent": 79,
   "tage": 2,
-  "text": "197 / 250 — 79 % erreicht",
+  "text": "198 / 250 — 79 % erreicht",
   "vorbei": false
  }
 }
