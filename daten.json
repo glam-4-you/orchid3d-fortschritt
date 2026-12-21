@@ -6,6 +6,18 @@
  ],
  "objekte": [
   {
+   "accession": "2014-0046",
+   "bild": "bilder/2014-0046.jpg",
+   "daten": [
+    "2026-12-21"
+   ],
+   "datum": "2026-12-21",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Pterostylis curta",
+   "scans": 1
+  },
+  {
    "accession": "2000-0377",
    "bild": "bilder/2000-0377.jpg",
    "daten": [
@@ -2220,19 +2232,19 @@
    "scans": 1
   }
  ],
- "scans": 191,
- "stand": "2026-12-21T11:50+01:00",
- "stand_text": "21.12.2026 11:50",
+ "scans": 192,
+ "stand": "2026-12-21T11:56+01:00",
+ "stand_text": "21.12.2026 11:56",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "61 offen, 2 Arbeitstage (Mo–Fr) → 30,5 Objekte je Arbeitstag",
+  "bedarf": "60 offen, 2 Arbeitstage (Mo–Fr) → 30,0 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 189,
-  "je_tag": 30.5,
-  "offen": 61,
+  "erreicht": 190,
+  "je_tag": 30.0,
+  "offen": 60,
   "prozent": 76,
   "tage": 2,
-  "text": "189 / 250 — 76 % erreicht",
+  "text": "190 / 250 — 76 % erreicht",
   "vorbei": false
  }
 }
