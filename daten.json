@@ -6,6 +6,18 @@
  ],
  "objekte": [
   {
+   "accession": "1979-2699",
+   "bild": "bilder/1979-2699.jpg",
+   "daten": [
+    "2026-12-21"
+   ],
+   "datum": "2026-12-21",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Dendrobium taylorii",
+   "scans": 1
+  },
+  {
    "accession": "2022-0020",
    "bild": "bilder/2022-0020.jpg",
    "daten": [
@@ -2460,19 +2472,19 @@
    "scans": 1
   }
  ],
- "scans": 211,
- "stand": "2026-12-21T17:32+01:00",
- "stand_text": "21.12.2026 17:32",
+ "scans": 212,
+ "stand": "2026-12-21T17:45+01:00",
+ "stand_text": "21.12.2026 17:45",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "41 offen, 2 Arbeitstage (Mo–Fr) → 20,5 Objekte je Arbeitstag",
+  "bedarf": "40 offen, 2 Arbeitstage (Mo–Fr) → 20,0 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 209,
-  "je_tag": 20.5,
-  "offen": 41,
+  "erreicht": 210,
+  "je_tag": 20.0,
+  "offen": 40,
   "prozent": 84,
   "tage": 2,
-  "text": "209 / 250 — 84 % erreicht",
+  "text": "210 / 250 — 84 % erreicht",
   "vorbei": false
  }
 }
