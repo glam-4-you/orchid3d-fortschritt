@@ -6,6 +6,18 @@
  ],
  "objekte": [
   {
+   "accession": "2026-0122",
+   "bild": "bilder/2026-0122.jpg",
+   "daten": [
+    "2026-12-21"
+   ],
+   "datum": "2026-12-21",
+   "in_liste": false,
+   "mehrfach": false,
+   "name": null,
+   "scans": 1
+  },
+  {
    "accession": "2010-0052",
    "bild": "bilder/2010-0052.jpg",
    "daten": [
@@ -2352,19 +2364,19 @@
    "scans": 1
   }
  ],
- "scans": 202,
- "stand": "2026-12-21T15:08+01:00",
- "stand_text": "21.12.2026 15:08",
+ "scans": 203,
+ "stand": "2026-12-21T15:28+01:00",
+ "stand_text": "21.12.2026 15:28",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "50 offen, 2 Arbeitstage (Mo–Fr) → 25,0 Objekte je Arbeitstag",
+  "bedarf": "49 offen, 2 Arbeitstage (Mo–Fr) → 24,5 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 200,
-  "je_tag": 25.0,
-  "offen": 50,
+  "erreicht": 201,
+  "je_tag": 24.5,
+  "offen": 49,
   "prozent": 80,
   "tage": 2,
-  "text": "200 / 250 — 80 % erreicht",
+  "text": "201 / 250 — 80 % erreicht",
   "vorbei": false
  }
 }
