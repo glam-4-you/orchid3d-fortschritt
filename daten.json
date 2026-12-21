@@ -6,6 +6,18 @@
  ],
  "objekte": [
   {
+   "accession": "1988-0837",
+   "bild": "bilder/1988-0837.jpg",
+   "daten": [
+    "2026-12-21"
+   ],
+   "datum": "2026-12-21",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Cymbidium iridioides",
+   "scans": 1
+  },
+  {
    "accession": "2016-0171",
    "bild": "bilder/2016-0171.jpg",
    "daten": [
@@ -2280,19 +2292,19 @@
    "scans": 1
   }
  ],
- "scans": 196,
- "stand": "2026-12-21T12:20+01:00",
- "stand_text": "21.12.2026 12:20",
+ "scans": 197,
+ "stand": "2026-12-21T12:32+01:00",
+ "stand_text": "21.12.2026 12:32",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "56 offen, 2 Arbeitstage (Mo–Fr) → 28,0 Objekte je Arbeitstag",
+  "bedarf": "55 offen, 2 Arbeitstage (Mo–Fr) → 27,5 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 194,
-  "je_tag": 28.0,
-  "offen": 56,
+  "erreicht": 195,
+  "je_tag": 27.5,
+  "offen": 55,
   "prozent": 78,
   "tage": 2,
-  "text": "194 / 250 — 78 % erreicht",
+  "text": "195 / 250 — 78 % erreicht",
   "vorbei": false
  }
 }
