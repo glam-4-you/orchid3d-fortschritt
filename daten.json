@@ -6,6 +6,18 @@
  ],
  "objekte": [
   {
+   "accession": "2016-0171",
+   "bild": "bilder/2016-0171.jpg",
+   "daten": [
+    "2026-12-21"
+   ],
+   "datum": "2026-12-21",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Dendrochilum stenophyllum",
+   "scans": 1
+  },
+  {
    "accession": "2016-0169",
    "bild": "bilder/2016-0169.jpg",
    "daten": [
@@ -2268,19 +2280,19 @@
    "scans": 1
   }
  ],
- "scans": 195,
+ "scans": 196,
  "stand": "2026-12-21T12:19+01:00",
  "stand_text": "21.12.2026 12:19",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "57 offen, 2 Arbeitstage (Mo–Fr) → 28,5 Objekte je Arbeitstag",
+  "bedarf": "56 offen, 2 Arbeitstage (Mo–Fr) → 28,0 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 193,
-  "je_tag": 28.5,
-  "offen": 57,
-  "prozent": 77,
+  "erreicht": 194,
+  "je_tag": 28.0,
+  "offen": 56,
+  "prozent": 78,
   "tage": 2,
-  "text": "193 / 250 — 77 % erreicht",
+  "text": "194 / 250 — 78 % erreicht",
   "vorbei": false
  }
 }
