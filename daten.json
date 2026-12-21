@@ -6,6 +6,18 @@
  ],
  "objekte": [
   {
+   "accession": "2022-0010",
+   "bild": "bilder/2022-0010.jpg",
+   "daten": [
+    "2026-12-21"
+   ],
+   "datum": "2026-12-21",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Paphiopedilum victoria-mariae",
+   "scans": 1
+  },
+  {
    "accession": "1987-1093",
    "bild": "bilder/1987-1093.jpg",
    "daten": [
@@ -2376,19 +2388,19 @@
    "scans": 1
   }
  ],
- "scans": 204,
- "stand": "2026-12-21T15:35+01:00",
- "stand_text": "21.12.2026 15:35",
+ "scans": 205,
+ "stand": "2026-12-21T15:46+01:00",
+ "stand_text": "21.12.2026 15:46",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "48 offen, 2 Arbeitstage (Mo–Fr) → 24,0 Objekte je Arbeitstag",
+  "bedarf": "47 offen, 2 Arbeitstage (Mo–Fr) → 23,5 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 202,
-  "je_tag": 24.0,
-  "offen": 48,
+  "erreicht": 203,
+  "je_tag": 23.5,
+  "offen": 47,
   "prozent": 81,
   "tage": 2,
-  "text": "202 / 250 — 81 % erreicht",
+  "text": "203 / 250 — 81 % erreicht",
   "vorbei": false
  }
 }
