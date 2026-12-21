@@ -7,6 +7,7 @@
  "objekte": [
   {
    "accession": "2016-0169",
+   "bild": "bilder/2016-0169.jpg",
    "daten": [
     "2026-12-21"
    ],
@@ -18,6 +19,7 @@
   },
   {
    "accession": "1979-2727",
+   "bild": "bilder/1979-2727.jpg",
    "daten": [
     "2026-12-21"
    ],
@@ -2267,8 +2269,8 @@
   }
  ],
  "scans": 195,
- "stand": "2026-12-21T12:14+01:00",
- "stand_text": "21.12.2026 12:14",
+ "stand": "2026-12-21T12:19+01:00",
+ "stand_text": "21.12.2026 12:19",
  "ziel": {
   "anzahl": 250,
   "bedarf": "57 offen, 2 Arbeitstage (Mo–Fr) → 28,5 Objekte je Arbeitstag",
