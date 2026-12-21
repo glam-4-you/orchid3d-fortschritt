@@ -6,6 +6,17 @@
  ],
  "objekte": [
   {
+   "accession": "1979-2421",
+   "daten": [
+    "2026-12-21"
+   ],
+   "datum": "2026-12-21",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Arpophyllum spicatum",
+   "scans": 1
+  },
+  {
    "accession": "2026-0123",
    "bild": "bilder/2026-0123.jpg",
    "daten": [
@@ -2436,19 +2447,19 @@
    "scans": 1
   }
  ],
- "scans": 209,
- "stand": "2026-12-21T16:35+01:00",
- "stand_text": "21.12.2026 16:35",
+ "scans": 210,
+ "stand": "2026-12-21T16:54+01:00",
+ "stand_text": "21.12.2026 16:54",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "43 offen, 2 Arbeitstage (Mo–Fr) → 21,5 Objekte je Arbeitstag",
+  "bedarf": "42 offen, 2 Arbeitstage (Mo–Fr) → 21,0 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 207,
-  "je_tag": 21.5,
-  "offen": 43,
+  "erreicht": 208,
+  "je_tag": 21.0,
+  "offen": 42,
   "prozent": 83,
   "tage": 2,
-  "text": "207 / 250 — 83 % erreicht",
+  "text": "208 / 250 — 83 % erreicht",
   "vorbei": false
  }
 }
