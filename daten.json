@@ -6,6 +6,18 @@
  ],
  "objekte": [
   {
+   "accession": "1987-1093",
+   "bild": "bilder/1987-1093.jpg",
+   "daten": [
+    "2026-12-21"
+   ],
+   "datum": "2026-12-21",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Dendrobium aloifolium",
+   "scans": 1
+  },
+  {
    "accession": "2026-0122",
    "bild": "bilder/2026-0122.jpg",
    "daten": [
@@ -2364,19 +2376,19 @@
    "scans": 1
   }
  ],
- "scans": 203,
- "stand": "2026-12-21T15:28+01:00",
- "stand_text": "21.12.2026 15:28",
+ "scans": 204,
+ "stand": "2026-12-21T15:35+01:00",
+ "stand_text": "21.12.2026 15:35",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "49 offen, 2 Arbeitstage (Mo–Fr) → 24,5 Objekte je Arbeitstag",
+  "bedarf": "48 offen, 2 Arbeitstage (Mo–Fr) → 24,0 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 201,
-  "je_tag": 24.5,
-  "offen": 49,
-  "prozent": 80,
+  "erreicht": 202,
+  "je_tag": 24.0,
+  "offen": 48,
+  "prozent": 81,
   "tage": 2,
-  "text": "201 / 250 — 80 % erreicht",
+  "text": "202 / 250 — 81 % erreicht",
   "vorbei": false
  }
 }
