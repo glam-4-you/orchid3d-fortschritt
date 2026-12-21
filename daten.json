@@ -6,6 +6,17 @@
  ],
  "objekte": [
   {
+   "accession": "2016-0169",
+   "daten": [
+    "2026-12-21"
+   ],
+   "datum": "2026-12-21",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Dendrochilum serratoi",
+   "scans": 1
+  },
+  {
    "accession": "1979-2727",
    "daten": [
     "2026-12-21"
@@ -2255,19 +2266,19 @@
    "scans": 1
   }
  ],
- "scans": 194,
- "stand": "2026-12-21T12:08+01:00",
- "stand_text": "21.12.2026 12:08",
+ "scans": 195,
+ "stand": "2026-12-21T12:14+01:00",
+ "stand_text": "21.12.2026 12:14",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "58 offen, 2 Arbeitstage (Mo–Fr) → 29,0 Objekte je Arbeitstag",
+  "bedarf": "57 offen, 2 Arbeitstage (Mo–Fr) → 28,5 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 192,
-  "je_tag": 29.0,
-  "offen": 58,
+  "erreicht": 193,
+  "je_tag": 28.5,
+  "offen": 57,
   "prozent": 77,
   "tage": 2,
-  "text": "192 / 250 — 77 % erreicht",
+  "text": "193 / 250 — 77 % erreicht",
   "vorbei": false
  }
 }
