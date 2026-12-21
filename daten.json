@@ -6,6 +6,17 @@
  ],
  "objekte": [
   {
+   "accession": "1979-2727",
+   "daten": [
+    "2026-12-21"
+   ],
+   "datum": "2026-12-21",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Masdevallia tovarensis",
+   "scans": 1
+  },
+  {
    "accession": "2021-0112",
    "bild": "bilder/2021-0112.jpg",
    "daten": [
@@ -2244,19 +2255,19 @@
    "scans": 1
   }
  ],
- "scans": 193,
- "stand": "2026-12-21T12:03+01:00",
- "stand_text": "21.12.2026 12:03",
+ "scans": 194,
+ "stand": "2026-12-21T12:08+01:00",
+ "stand_text": "21.12.2026 12:08",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "59 offen, 2 Arbeitstage (Mo–Fr) → 29,5 Objekte je Arbeitstag",
+  "bedarf": "58 offen, 2 Arbeitstage (Mo–Fr) → 29,0 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 191,
-  "je_tag": 29.5,
-  "offen": 59,
-  "prozent": 76,
+  "erreicht": 192,
+  "je_tag": 29.0,
+  "offen": 58,
+  "prozent": 77,
   "tage": 2,
-  "text": "191 / 250 — 76 % erreicht",
+  "text": "192 / 250 — 77 % erreicht",
   "vorbei": false
  }
 }
