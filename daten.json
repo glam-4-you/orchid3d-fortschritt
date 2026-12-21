@@ -6,6 +6,18 @@
  ],
  "objekte": [
   {
+   "accession": "2022-0020",
+   "bild": "bilder/2022-0020.jpg",
+   "daten": [
+    "2026-12-21"
+   ],
+   "datum": "2026-12-21",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Psychopsis papilio",
+   "scans": 1
+  },
+  {
    "accession": "1979-2421",
    "bild": "bilder/1979-2421.jpg",
    "daten": [
@@ -2448,19 +2460,19 @@
    "scans": 1
   }
  ],
- "scans": 210,
- "stand": "2026-12-21T17:21+01:00",
- "stand_text": "21.12.2026 17:21",
+ "scans": 211,
+ "stand": "2026-12-21T17:32+01:00",
+ "stand_text": "21.12.2026 17:32",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "42 offen, 2 Arbeitstage (Mo–Fr) → 21,0 Objekte je Arbeitstag",
+  "bedarf": "41 offen, 2 Arbeitstage (Mo–Fr) → 20,5 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 208,
-  "je_tag": 21.0,
-  "offen": 42,
-  "prozent": 83,
+  "erreicht": 209,
+  "je_tag": 20.5,
+  "offen": 41,
+  "prozent": 84,
   "tage": 2,
-  "text": "208 / 250 — 83 % erreicht",
+  "text": "209 / 250 — 84 % erreicht",
   "vorbei": false
  }
 }
