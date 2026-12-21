@@ -6,6 +6,18 @@
  ],
  "objekte": [
   {
+   "accession": "1981-0203",
+   "bild": "bilder/1981-0203.jpg",
+   "daten": [
+    "2026-12-21"
+   ],
+   "datum": "2026-12-21",
+   "in_liste": true,
+   "mehrfach": false,
+   "name": "Bulbophyllum longiflorum",
+   "scans": 1
+  },
+  {
    "accession": "1988-0837",
    "bild": "bilder/1988-0837.jpg",
    "daten": [
@@ -2292,19 +2304,19 @@
    "scans": 1
   }
  ],
- "scans": 197,
- "stand": "2026-12-21T12:32+01:00",
- "stand_text": "21.12.2026 12:32",
+ "scans": 198,
+ "stand": "2026-12-21T12:46+01:00",
+ "stand_text": "21.12.2026 12:46",
  "ziel": {
   "anzahl": 250,
-  "bedarf": "55 offen, 2 Arbeitstage (Mo–Fr) → 27,5 Objekte je Arbeitstag",
+  "bedarf": "54 offen, 2 Arbeitstage (Mo–Fr) → 27,0 Objekte je Arbeitstag",
   "datum": "2026-12-22",
-  "erreicht": 195,
-  "je_tag": 27.5,
-  "offen": 55,
+  "erreicht": 196,
+  "je_tag": 27.0,
+  "offen": 54,
   "prozent": 78,
   "tage": 2,
-  "text": "195 / 250 — 78 % erreicht",
+  "text": "196 / 250 — 78 % erreicht",
   "vorbei": false
  }
 }
